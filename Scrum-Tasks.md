@@ -2,18 +2,19 @@ All steps of the development of new features and bug fixes are organized through
 
 ### User stories
 
-Any new task must be associated with a user story.
-A user story must match the following format:
-`As a <role>, I want to <action>, so that <reason>.`
-e.g. `As an active user, I want to log in to the app using my email, so that my data can be saved between sessions.`
-A user story should also contain acceptance criteria that list their requirements in more detail.
+Any new task must be associated with a user story.  
+A user story must match the following format:  
+`As a <role>, I want to <action>, so that <reason>.`  
+e.g. `As an active user, I want to log in to the app using my email, so that my data can be saved between sessions.`  
+A user story should also contain acceptance criteria that list their requirements in more detail.  
 New user stories can be added to the scrum board under the status `Product Backlog`.
 
 ### Issues
 
-Before starting development on a code related task, it should be converted to an issue. This can be done through the [scrum board](https://github.com/orgs/Signify-epfl/projects/2) by clicking a task.
-Once an assignee fixes the issue, they must create a pull request linked to that issue.
+Before starting development on a code related task, it should be converted to an issue. This can be done through the [scrum board](https://github.com/orgs/Signify-epfl/projects/2) by clicking a task.  
+Once an assignee fixes the issue, they must create a pull request linked to that issue.  
 A different developer will then need to approve the request to merge it with the app's main development branch.
+This approving developer should usually merge the changes instantly.
 
 ### Task Anatomy
 
