@@ -1,5 +1,3 @@
-# Signify Plans and Decisions
-
 ## Main Features
 * Real-time ASL recognition via phone camera.
 * Daily sign lessons.
