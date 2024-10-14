@@ -1,4 +1,4 @@
-# Signify Wiki
+# Signify Plans and Decisions
 
 ## Main Features
 * Real-time ASL recognition via phone camera.
