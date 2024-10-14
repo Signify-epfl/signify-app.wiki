@@ -1,0 +1,24 @@
+# Signify Wiki
+
+## Main Features
+* Real-time ASL recognition via phone camera.
+* Daily sign lessons.
+* Profile tracking and progress monitoring.
+* Interactive exercises and friend challenges.
+## Technologies Used
+* Firebase: User authentication and data storage.
+* Mediapipe: Hand landmark detection.
+* RandomForestClassifier: ASL recognition.
+## Features and Architecture
+* ASL Recognition Pipeline
+* Mediapipe: Used for extracting hand landmarks.
+* RandomForestClassifier (RFC): Recognizes ASL signs using pre-trained model.
+* Model Loading: The RFC model is loaded locally for fast real-time classification.
+## Key Decisions
+* Model Choice: Chose RandomForestClassifier for its high accuracy (99%) and mobile efficiency.
+* Figma Design: Revised the Figma design to be more concise and simple.
+* CI Update: Changed the Continuous Integration (CI) system for better workflow management.
+* Firebase Integration: Selected Firebase for handling user authentication and data storage.
+* Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
+* Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
+* Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
