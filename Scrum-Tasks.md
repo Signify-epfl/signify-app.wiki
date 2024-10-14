@@ -18,8 +18,8 @@ This approving developer should usually merge the changes instantly.
 
 ### Task Anatomy
 
-Before making any contribution, you **must** mark a task in the scrum board with the status `In Development`.
-Once completed, mark it as `In Review`.
+Before making any contribution, you **must** mark a task in the scrum board with the status `In Development`.  
+Once completed, mark it as `In Review`.  
 After a separate developer reviews your change, the task shall finally be marked as `Done`.
 
 The following fields in a task detail what the objective of your work is:
@@ -43,6 +43,7 @@ The following fields in a task detail what the objective of your work is:
 - scope: Which part of the project does this task primarily affect?
 - epic: Which broad set of features does this task aim to build up?
 
-The title and description of a change should match the conventions for git commit messages.
-Task fields are to be set as soon as possible in the task's life cycle.
-Each of these fields must be filled in by the time a task is marked as `Done`.
+The title and description of a change should match the conventions for git commit messages.  
+Task fields are to be set as soon as possible in the task's life cycle.  
+Each of these fields must be filled in by the time a task is marked as `Done`.  
+
