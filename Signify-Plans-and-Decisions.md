@@ -20,3 +20,9 @@
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
 * Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
 * Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
+
+## Individual retros
+
+### Yahya Skalli's Retrospective  
+🔗 [**Individual Retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1)  
+*Reflecting on the journey, accomplishments, and opportunities for growth during this phase.*
