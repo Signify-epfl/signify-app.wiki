@@ -21,9 +21,8 @@
 * Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
 * Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
 ## Standup meeting retro
-
-## Individual retros
-🔗 [**Team retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1)  
+🔗 [**Team retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1) 
+## Individual retros 
 ### Yahya Skalli's Retrospective  
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1d9GuM0n4njCy0uYUuPyIJdp1Q_ilcfBkckkA7kanZZg/edit?gid=0#gid=0)  
 
