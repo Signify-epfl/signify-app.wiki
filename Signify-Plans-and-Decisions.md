@@ -26,3 +26,6 @@
 ### Yahya Skalli's Retrospective  
 🔗 [**Individual Retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1)  
 *Reflecting on the journey, accomplishments, and opportunities for growth during this phase.*
+
+### Ziyad Baghouri's Retrospective
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1-DWZfKWAeuiY2X5QHKghI1FRHsedKoM80a5gbOAeWjs/edit?usp=sharing)
