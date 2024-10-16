@@ -20,6 +20,8 @@
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
 * Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
 * Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
+## Team retro
+🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
 ## Standup meeting retro
 🔗 [**Team retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1) 
 ## Individual retros 
