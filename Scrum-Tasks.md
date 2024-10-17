@@ -14,8 +14,8 @@ New user stories can be added to the scrum board under the status `Product Backl
 
 Before starting development on a code related task, it should be converted to an issue. This can be done through the [scrum board](https://github.com/orgs/Signify-epfl/projects/2) by clicking a task.  
 Once an assignee fixes the issue, they must create a pull request linked to that issue.  
-A different developer will then need to approve the request to merge it with the app's main development branch.
-This approving developer should usually merge the changes instantly.
+Two different developers will then need to review and approve the request to merge it with the app's main development branch.
+The last approving developer should usually merge the changes instantly.
 
 ### Task Anatomy
 
