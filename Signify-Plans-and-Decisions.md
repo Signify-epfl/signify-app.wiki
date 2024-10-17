@@ -66,3 +66,4 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 ### Thomas Pont's Retrospective
 
 ### Ghulam Rrustemi's Retrospective
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1GjbZN53cBXaIP07YfV-mdOj5zea9XN60ES7N1rZQ6hI/edit?usp=sharing)
