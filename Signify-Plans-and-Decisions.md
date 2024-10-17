@@ -45,6 +45,8 @@ This architecture shows a clear separation between the visual elements (UI Layer
 Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-attachments/files/17415594/signify-diagram.pdf) .
 ## Team retro
 🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
+## Standup minutes retro
+🔗 [**Standup minutes retro**](https://docs.google.com/spreadsheets/d/10NsTbiJ8bHRDkHJrSPNhKTaIdseSmw5dOdmblQp5Ffw/edit?gid=0#gid=0)
 ## Standup meeting retro
 🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/10NsTbiJ8bHRDkHJrSPNhKTaIdseSmw5dOdmblQp5Ffw/edit?gid=0#gid=0) 
 ## Individual retros 
