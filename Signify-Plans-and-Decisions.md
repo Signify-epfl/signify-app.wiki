@@ -62,3 +62,7 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 
 ### Nassim Bensalah's Retrospective
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1nGsM0XjUudc_yqf5buEPGmSGGBlgFYGE5PdJILoYNWU/edit?gid=0#gid=0)
+
+### Thomas Pont's Retrospective
+
+### Ghulam Rrustemi's Retrospective
