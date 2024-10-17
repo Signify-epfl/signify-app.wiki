@@ -53,3 +53,5 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 
 ### Ziyad Baghouri's Retrospective
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1-DWZfKWAeuiY2X5QHKghI1FRHsedKoM80a5gbOAeWjs/edit?usp=sharing)
+
+### Nada Ezziti's Retrospective
