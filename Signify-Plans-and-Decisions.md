@@ -46,7 +46,7 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 ## Team retro
 🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
 ## Standup meeting retro
-🔗 [**Team retro**](https://kollabe.com/retro?retroKey=d04e5a698c8d482c83469d645bb03ee1) 
+🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/10NsTbiJ8bHRDkHJrSPNhKTaIdseSmw5dOdmblQp5Ffw/edit?gid=0#gid=0) 
 ## Individual retros 
 ### Yahya Skalli's Retrospective  
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1d9GuM0n4njCy0uYUuPyIJdp1Q_ilcfBkckkA7kanZZg/edit?gid=0#gid=0)  
