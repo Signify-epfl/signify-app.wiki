@@ -55,3 +55,4 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1-DWZfKWAeuiY2X5QHKghI1FRHsedKoM80a5gbOAeWjs/edit?usp=sharing)
 
 ### Nada Ezziti's Retrospective
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1DYMC4I_5nE1SgTgcXAOI_pjBjS4hmLXQbHVnhPeZoi8/edit?gid=2104623826#gid=2104623826)
