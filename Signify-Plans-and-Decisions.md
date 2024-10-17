@@ -59,3 +59,6 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 
 ### Samy Messouak's Retrospective
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1n3zevCWiqs-fgFtgCZ62NP2Y6jsHaU5nesw4J9fs8NE/edit?usp=sharing)
+
+### Nassim Bensalah's Retrospective
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1nGsM0XjUudc_yqf5buEPGmSGGBlgFYGE5PdJILoYNWU/edit?gid=0#gid=0)
