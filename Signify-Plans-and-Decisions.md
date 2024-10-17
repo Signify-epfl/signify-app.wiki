@@ -58,4 +58,4 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1DYMC4I_5nE1SgTgcXAOI_pjBjS4hmLXQbHVnhPeZoi8/edit?gid=2104623826#gid=2104623826)
 
 ### Samy Messouak's Retrospective
-[**Individual Retro**](https://docs.google.com/spreadsheets/d/1n3zevCWiqs-fgFtgCZ62NP2Y6jsHaU5nesw4J9fs8NE/edit?usp=sharing)
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1n3zevCWiqs-fgFtgCZ62NP2Y6jsHaU5nesw4J9fs8NE/edit?usp=sharing)
