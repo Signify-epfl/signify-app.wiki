@@ -67,7 +67,7 @@ Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-att
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1nGsM0XjUudc_yqf5buEPGmSGGBlgFYGE5PdJILoYNWU/edit?gid=0#gid=0)
 
 ### Thomas Pont's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1Pajl-ccgkZd-VDVeAFbLXvLUwgcRRGX9Un9GSFK8GlQ/edit?usp=drivesdk)
+🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1sjOvXLRrZzaM4cTxKeMARlvAKBtEyq4PfEMpyEBM_pM/edit?usp=sharing)
 
 ### Ghulam Rrustemi's Retrospective
 🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1GjbZN53cBXaIP07YfV-mdOj5zea9XN60ES7N1rZQ6hI/edit?usp=sharing)
