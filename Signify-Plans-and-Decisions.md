@@ -43,8 +43,7 @@ Friends Data: Manages social connections and associated interactions.
 Transition: Refers to the state changes or navigation between different screens or activities within the app.
 This architecture shows a clear separation between the visual elements (UI Layer) and the data management (Data Layer), which ensures modularity and better maintainability of the codebase.
 Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-attachments/files/17415594/signify-diagram.pdf) .
-## APK link : 
- The link of the APK is [**here**](https://i.diawi.com/BL9pPk)
+
 ## Team retro
 🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
 ## Standup minutes retro
