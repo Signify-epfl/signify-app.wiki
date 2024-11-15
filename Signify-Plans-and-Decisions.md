@@ -20,29 +20,9 @@
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
 * Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
 * Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
-## Architecture Diagram
-The Signify App Architecture consists of two main layers: the UI Layer and the Data Layer.
+## Architecture Diagram :
+[**Diagram**](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
 
-UI Layer:
-This layer is responsible for the visual and interactive components that users engage with. It includes several sections that correspond to different features of the app:
-
-Home: The main screen that likely provides an overview or quick access to the app's key features.
-Profile: A screen where users can manage personal information.
-Challenge: Includes both the option to create a new challenge and view challenge history.
-Quest: Another feature tied to user challenges, perhaps focusing on longer or more complex tasks.
-Exercise/Practice: An area where users can practice skills related to the app’s core functionality, such as hand recognition for ASL.
-Friends: A social component where users can manage connections with others.
-Settings: Where users can adjust preferences, app behavior, or manage account settings.
-Statistics: Likely provides performance data related to user activities such as challenges and quests.
-Data Layer:
-This layer handles the app's underlying data structure and logic. Key components include:
-
-HandLandMarks Position: Likely responsible for processing and storing hand position data, which is a core part of the app’s hand gesture recognition functionality.
-Challenge Data: Manages data related to user challenges.
-Friends Data: Manages social connections and associated interactions.
-Transition: Refers to the state changes or navigation between different screens or activities within the app.
-This architecture shows a clear separation between the visual elements (UI Layer) and the data management (Data Layer), which ensures modularity and better maintainability of the codebase.
-Here you can fin the diagram : [signify-diagram.pdf](https://github.com/user-attachments/files/17415594/signify-diagram.pdf) .
 
 ## Team retro
 🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
