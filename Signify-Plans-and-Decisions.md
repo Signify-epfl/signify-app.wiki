@@ -21,7 +21,7 @@
 * Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
 * Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
 ## Architecture Diagram :
-[**Diagram**](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
+🔗 [**Diagram**](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
 
 
 ## Team retro
