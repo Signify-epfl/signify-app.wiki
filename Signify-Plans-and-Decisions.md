@@ -1,8 +1,9 @@
 ## Main Features
 * Real-time ASL recognition via phone camera.
-* Daily sign lessons.
+* Daily quests.
 * Profile tracking and progress monitoring.
 * Interactive exercises and friend challenges.
+* Quizzes 
 ## Technologies Used
 * Firebase: User authentication and data storage.
 * Mediapipe: Hand landmark detection.
