@@ -14,9 +14,9 @@ The [team retrospective](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Z
 
 The [stand-up minutes](https://docs.google.com/spreadsheets/d/10NsTbiJ8bHRDkHJrSPNhKTaIdseSmw5dOdmblQp5Ffw/edit?gid=0#gid=0) holds a personal transcript of each developer's progress at the time of each weekly team meeting.
 
-## Individual retrospective
+## Individual retrospectives
 
-Each developer fills in their individual retrospectives weekly, where they comment on their tasks, and the obstacles they've encountered.
+Each developer fills in their individual retrospective weekly, where they comment on their tasks, and the obstacles they've encountered.
 Here's a list of links to each developer's retrospective,
 - [Yahya Skalli](https://docs.google.com/spreadsheets/d/1d9GuM0n4njCy0uYUuPyIJdp1Q_ilcfBkckkA7kanZZg/edit?gid=0#gid=0)
 - [Ziyad Baghouri](https://docs.google.com/spreadsheets/d/1Zt2EY09i-XIQJ-PT5u13U8GpASYj-d7FlLuzt1KUmA8/edit?usp=sharing)
