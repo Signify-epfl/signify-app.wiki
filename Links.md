@@ -1,11 +1,5 @@
 Here, we collect links to the various resources used in this project's development.
 
-## [Figma](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0)
-The [Figma design](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0) defines the look of every screen to guide developers.
-
-## [Architecture Diagram](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
-The [architecture diagram](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1) details the interactions between screens and backend functionality.
-
 ## [Team retrosoective](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
 
 The [team retrospective](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing) holds a weekly analysis of the team's performance.
@@ -25,3 +19,17 @@ Here's a list of links to each developer's retrospective,
 - [Nassim Bensalah](https://docs.google.com/spreadsheets/d/1nGsM0XjUudc_yqf5buEPGmSGGBlgFYGE5PdJILoYNWU/edit?gid=0#gid=0)
 - [Thomas Pont](https://docs.google.com/spreadsheets/d/1sjOvXLRrZzaM4cTxKeMARlvAKBtEyq4PfEMpyEBM_pM/edit?usp=sharing)
 - [Ghulam Rrustemi](https://docs.google.com/spreadsheets/d/1GjbZN53cBXaIP07YfV-mdOj5zea9XN60ES7N1rZQ6hI/edit?usp=sharing)
+
+## [Figma](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0)
+The [Figma design](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0) defines the look of every screen to guide developers.
+
+## [Architecture Diagram](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
+The [architecture diagram](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1) details the interactions between screens and backend functionality.
+
+## [SonarCould](https://sonarcloud.io/summary/new_code?id=Signify-epfl_signify-app)
+
+[SonarCloud](https://sonarcloud.io/summary/new_code?id=Signify-epfl_signify-app) provides us with a detailed test coverage and code quality report at every step of the app's development.
+
+## [Scrum Board](https://github.com/orgs/Signify-epfl/projects/2/views/1)
+
+The [scrum board](https://github.com/orgs/Signify-epfl/projects/2/views/1) lists the tasks that each developer has, assigned to them, for each sprint.
