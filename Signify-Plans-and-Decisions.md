@@ -1,27 +1,42 @@
 ## Signify
 
-Signify is an interactive and social learning app, that aims to teach American Sign Language fingerspelling to its users.
+Signify is an interactive and social learning app, that aims to teach American Sign Language fingerspelling to its users. The app focuses on teaching users the sign language gesture for each letter of the american alphabet.
 
 ## Features
 
-Here's a list of all the features of the Signify app.
+Here's a list of the main features of the Signify app.
 
 ### Practice
 
 * Real-time ASL recognition via phone camera.
 * Daily quest videos on learning a word.
 * ASL letter dictionary with tips and images.
-* Fingerspelling exercises with live feedback and varying difficulties
-
-### Social
-
-* Interactive exercises and friend challenges.
+* Fingerspelling exercises with live feedback and varying difficulties.
+* Multiple choice quizzes that test gesture knowledge.
 
 ### Account
 
-* Profile tracking and progress monitoring.
+* Progress saving through Google authentication.
+* Personal statistics on user achievements.
+* Unauthenticated mode with limited features.
+
+### Social
+
+* Friends system with friend requests and unfriending.
+* Challenges to compete on exercises with friends.
+* Personalizable username and profile picture.
+* Feedback for for the developers.
 
 ### Settings
+
+* Dark mode option.
+* Language selection between English and French.
+
+### Bonus
+
+* Skippable welcome screen to greet the user.
+* Tutorial that points new users towards important features.
+* Help popup that explains important screens.
 
 ## Technologies Used
 * Firebase: User authentication and data storage.
