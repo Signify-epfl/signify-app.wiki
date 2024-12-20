@@ -58,34 +58,3 @@ We've also chosen to use the following systems to help develop the app.
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
 * Meeting Schedule: We meet one evening per week to coordinate on the app's development.
 * Language Expansion: We've decided to focus on ASL with the potential to expand to British Sign Language (BSL) and French Sign Language (LSF) in the future.
-
-## Architecture Diagram :
-🔗 [**Diagram**](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
-
-
-## Team retro
-🔗 [**Team retro**](https://docs.google.com/spreadsheets/d/1ANcxsOrdSIAQU0Zh9hFACNy-XZQDLGGop1e7Ds4Z0G4/edit?usp=sharing)
-## Standup minutes retro
-🔗 [**Standup minutes retro**](https://docs.google.com/spreadsheets/d/10NsTbiJ8bHRDkHJrSPNhKTaIdseSmw5dOdmblQp5Ffw/edit?gid=0#gid=0)
-
-## Individual retros 
-### Yahya Skalli's Retrospective  
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1d9GuM0n4njCy0uYUuPyIJdp1Q_ilcfBkckkA7kanZZg/edit?gid=0#gid=0)  
-
-### Ziyad Baghouri's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1Zt2EY09i-XIQJ-PT5u13U8GpASYj-d7FlLuzt1KUmA8/edit?usp=sharing)
-
-### Nada Ezziti's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1FSH9dtTZ4Uz983k1q1e6GCQFp3s3MjpddGCPVfz8OoE/edit?gid=1879341638#gid=1879341638)
-
-### Samy Messouak's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1n3zevCWiqs-fgFtgCZ62NP2Y6jsHaU5nesw4J9fs8NE/edit?usp=sharing)
-
-### Nassim Bensalah's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1nGsM0XjUudc_yqf5buEPGmSGGBlgFYGE5PdJILoYNWU/edit?gid=0#gid=0)
-
-### Thomas Pont's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1sjOvXLRrZzaM4cTxKeMARlvAKBtEyq4PfEMpyEBM_pM/edit?usp=sharing)
-
-### Ghulam Rrustemi's Retrospective
-🔗 [**Individual Retro**](https://docs.google.com/spreadsheets/d/1GjbZN53cBXaIP07YfV-mdOj5zea9XN60ES7N1rZQ6hI/edit?usp=sharing)
