@@ -39,22 +39,26 @@ Here's a list of the main features of the Signify app.
 * Help popup that explains important screens.
 
 ## Technologies Used
+
+Signify is build upon the following crucial technologies.
+
 * Firebase: User authentication and data storage.
-* Mediapipe: Hand landmark detection.
-* RandomForestClassifier: ASL recognition.
-## Features and Architecture
-* ASL Recognition Pipeline
-* Mediapipe: Used for extracting hand landmarks.
-* RandomForestClassifier (RFC): Recognizes ASL signs using pre-trained model.
-* Model Loading: The RFC model is loaded locally for fast real-time classification.
+* Mediapipe: Detects hand positions.
+* RandomForestClassifier: Recognizes ASL gestures using a pre-trained model.
+* Model Loading: The RandomForestClassifier model is loaded locally for fast real-time classification.
+
 ## Key Decisions
+
+We've also chosen to use the following systems to help develop the app.
+
 * Model Choice: Chose RandomForestClassifier for its high accuracy (99%) and mobile efficiency.
-* Figma Design: Revised the Figma design to be more concise and simple.
-* CI Update: Changed the Continuous Integration (CI) system for better workflow management.
-* Firebase Integration: Selected Firebase for handling user authentication and data storage.
+* Figma Design: We use [Figma](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0), to plan the app's UI efficiently.
+* CI: The Continuous Integration (CI) system on Github runs tests, writes test reports, and builds an APK of the app, for a more streamlined development experience.
+* Firebase Integration: Firebase is used for handling user authentication and data storage, for a centralised solution for saving user actions.
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
-* Meeting Schedule: Agreed to meet at least a week before Friday meetings with the TA’s.
-* Language Expansion: Initial focus on ASL with plans to expand to British Sign Language (BSL) and French Sign Language (LSF).
+* Meeting Schedule: We meet one evening per week to coordinate on the app's development.
+* Language Expansion: We've decided to focus on ASL with the potential to expand to British Sign Language (BSL) and French Sign Language (LSF) in the future.
+
 ## Architecture Diagram :
 🔗 [**Diagram**](https://www.figma.com/design/hlQylWZIhk8x0vgpsjjFyf/Architecture-diagram?t=3UECLHTJrNXNvBNk-1)
 
