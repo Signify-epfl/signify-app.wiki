@@ -52,7 +52,7 @@ Signify is build upon the following crucial technologies.
 Here's a list of solutions we've agreed on during the development of the project.
 
 * Model Choice: Chose RandomForestClassifier for its high accuracy (99%) and mobile efficiency.
-* Figma Design: We use [Figma](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0), to plan the app's UI efficiently.
+* [Figma Design](https://www.figma.com/design/2kzILCdZRQU1I76wimIaJg/Signify-App?node-id=0-1&p=f&t=qd1ptSS2CHtNNATg-0): We use Figma, to plan the app's UI efficiently.
 * CI: The Continuous Integration (CI) system on Github runs tests, writes test reports, and builds an APK of the app, for a more streamlined development experience.
 * Firebase Integration: Firebase is used for handling user authentication and data storage, for a centralised solution for saving user actions.
 * Camera Access: Integrated CameraX API for smooth camera usage and real-time video processing.
